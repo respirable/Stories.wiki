@@ -22,7 +22,5 @@ A: Send your answers to *the guy#6349* (on discord, duh). You can submit all, a 
 
 A: 5 trillion voyagers (312.5 billion voyagers per correct answer) & Better Immunity+ role (requires at least 12 correct answers)
 
-There's no set deadline yet so take your time.
-
-*For every
+There's no set deadline yet so take your time. (may be 14 days after the first submission)
 
