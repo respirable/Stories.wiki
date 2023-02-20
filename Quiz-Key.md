@@ -20,13 +20,9 @@ A: Send your answers to *the guy#6349* (on discord, duh). You can submit all, a 
 
 **Q: What's the grand prize?**
 
-A: 5 trillion voyagers & Better Immunity+ role (will be turned into 2 Better immunity, 3 Permanent Omega Immunity, 4 Permanent Half Immune, 5 Omega Immunity or 6+ Half immune if solved by multiple people)
+A: 5 trillion voyagers (312.5 billion voyagers per correct answer) & Better Immunity+ role (requires at least 12 correct answers)
 
 There's no set deadline yet so take your time.
 
-*If for example, a person solves levels 1-3 and the other solves levels 4-6, they'll each get 2.5 trillion voyagers*
-
-*If too many people solved the quiz, the prize will be given to random people, instead of all*
-
-*The rewarding system is pretty complex, so uhh... submit your answers now and claim your piece(?) of the 5 trillion voyagers*
+*For every
 
