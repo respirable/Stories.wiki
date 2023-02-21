@@ -30,5 +30,5 @@ and 1 out of the following:
 
 3) my MC hardcore world (10 correct answers required)
 
-4) bux (0.01/4 correct answers
+4) bux (0.01/4 correct answers)
 
