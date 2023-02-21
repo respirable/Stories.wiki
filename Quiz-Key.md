@@ -20,11 +20,15 @@ A: Send your answers to *the guy#6349* (on discord, duh). You can submit all, a 
 
 **Q: What's the prize?**
 
-A: 1) 5 trillion voyagers (312.5 bil/correct answer), 2) better immunity+ role (12 correct answers required), and one of the following:
+A: 
 
-3) my hardcore world (9 correct answers required)
+1) 5 trillion voyagers (312.5 bil/correct answer)
 
-4) bucks ($0.01/4 correct answers)
+2) better immunity+ role (12 correct answers required)
 
-There's no set deadline yet so take your time. (maybe 14 days after the first submission)
+and 1 out of the following:
+
+3) my MC hardcore world (10 correct answers required)
+
+4) bux (0.01/4 correct answers
 
