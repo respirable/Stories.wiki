@@ -22,9 +22,9 @@ A: Send your answers to *the guy#6349* (on discord, duh). You can submit all, a 
 
 A: 1) 5 trillion voyagers (312.5 bil/correct answer), 2) better immunity+ role (12 correct answers required), and one of the following:
 
-3) my hardcore world
+3) my hardcore world (9 correct answers required)
 
-4) $$$
+4) bucks ($0.01/4 correct answers)
 
 There's no set deadline yet so take your time. (maybe 14 days after the first submission)
 
