@@ -18,9 +18,13 @@ A: https://github.com/IamnotTanzania/quizzes. Read the instructions (README.md) 
 
 A: Send your answers to *the guy#6349* (on discord, duh). You can submit all, a few, or even one message. Make sure to state the level and message number or else your submission will be declined. If your answer is correct, it'll be posted here along with your name. (hehe).
 
-**Q: What's the grand prize?**
+**Q: What's the prize?**
 
-A: 5 trillion voyagers (312.5 billion voyagers per correct answer) & Better Immunity+ role (requires at least 12 correct answers)
+A: 1) 5 trillion voyagers (312.5 bil/correct answer), 2) better immunity+ role (12 correct answers required), and one of the following:
 
-There's no set deadline yet so take your time. (may be 14 days after the first submission)
+3) my hardcore world
+
+4) $$$
+
+There's no set deadline yet so take your time. (maybe 14 days after the first submission)
 
