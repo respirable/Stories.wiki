@@ -20,7 +20,7 @@ A: Send your answers to *guy#6349* (on discord, duh). You can submit all, a few,
 
 If you don't have a Discord account, DM me your answers on Twitter: https://twitter.com/terribledom
 
-If you don't have Discord or Twitter (or submit anywhere but Discord and Twitter), you aren't eligible for any reward.
+I don't accept submissions elsewhere.
 
 **Q: What's the prize?**
 
