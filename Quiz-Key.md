@@ -28,13 +28,23 @@ A:
 
 1) 5 trillion voyagers (312.5 bil/correct answer)
 
+ALONG WITH
+
 2) better immunity+ role (12 correct answers required)
+
+3) better immunity role (11 correct answers required)
+
+4) permanent omega immunity role (9 correct answers required)
+
+5) omega immunity role (7 correct answers required)
+
+6) half immune role (1 correct answer required)
 
 (above prizes require a discord account)
 
 and 1 out of the following (optional):
 
-3) my MC hardcore world (10 correct answers required)
+7) my MC hardcore world (10 correct answers required)
 
-4) bux (0.01/4 correct answers)
+8) bux (0.01/4 correct answers)
 
