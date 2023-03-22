@@ -38,13 +38,15 @@ ALONG WITH
 
 5) omega immunity role (7 correct answers required)
 
-6) half immune role (1 correct answer required)
+6) eliminator 2 resistance (6 correct answers required)
+
+7) half immune role (1 correct answer required)
 
 (above prizes require a discord account)
 
 and 1 out of the following (optional):
 
-7) my MC hardcore world (10 correct answers required)
+8) my MC hardcore world (10 correct answers required)
 
-8) bux (0.01/4 correct answers)
+9) bux (0.01/4 correct answers)
 
