@@ -16,11 +16,17 @@ A: https://github.com/IamnotTanzania/quizzes. Read the instructions (README.md) 
 
 **Q: How do I submit my answers?**
 
-A: Send your answers to *guy#6349* (on discord, duh). You can submit all, a few, or even one message. Make sure to state the level and message number or else your submission will be declined. If your answer is correct, it'll be posted here along with your name. (hehe). 
+A: 4 ways
 
-If you don't have a Discord account, DM me your answers on Twitter: https://twitter.com/terribledom
+1. DM your answers to **the guy#6349** (you'll need to send a FR first) (quite slow, but faster than email)
 
-I don't accept submissions elsewhere.
+2. List your answers in any channel in my server but #e-liminator-2. (quickest way to submit answer but not recommended).
+
+3. Send me an email (email can easily be found, somewhere) (a reply can range from 7-1000 days, my email is filled with stuff)
+
+4. DM your answers to Twitter: https://twitter.com/terribledom (second quickest way to submit answer)
+
+There is no other ways to submit your answer
 
 **Q: What's the prize?**
 
