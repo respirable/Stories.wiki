@@ -40,13 +40,17 @@ ALONG WITH
 
 6) eliminator 2 resistance (6 correct answers required)
 
-7) half immune role (1 correct answer required)
+7) permanent half immune role (5 correct answers required)
+
+8) half immune role (1 correct answer required)
 
 (above prizes require a discord account)
 
 and 1 out of the following (optional):
 
-8) my MC hardcore world (10 correct answers required)
+9) my MC hardcore world (10 correct answers required)
 
-9) bux (0.01/4 correct answers)
+10) bux (0.01/4 correct answers)
+
+11) my facebook account (16 correct answers required)
 
