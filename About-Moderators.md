@@ -6,7 +6,7 @@ For my own server, I only need 1 moderator. Which is myself (gifted honey bee).
 
 ### Why Only One Person?
 
-I am the sole moderator of this server. The reason for this is due to a low level of activity on the server. Currently, the server only has 1-2 active members, with a leave/join rate of 95/100 (or 95%). As such, moderation here requires minimal time and attention.
+I am the sole moderator of this server. The reason for this is due to a low level of activity on the server. Currently, the server only has 1-2 active members, with a leave/join rate of around 99/100 (or 99%). As such, moderation here requires minimal time and attention.
 
 This low level of activity and engagement on the server is why moderation on the server is considered subpar. Although the server's moderation may be less than optimal, the absence of extensive communication channels and interactions makes it unnecessary to add more moderators.
 
