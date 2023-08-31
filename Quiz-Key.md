@@ -18,7 +18,7 @@ A: https://github.com/IamnotTanzania/quizzes. Read the instructions (README.md) 
 
 A: 4 ways
 
-1. DM your answers to **the guy#6349** (you'll need to send a FR first) (quite slow, but faster than email)
+1. DM your answers to **respirable** or **respirables** on discord (you'll need to send a FR first) (quite slow, but faster than email)
 
 2. List your answers in any channel in my server but #e-liminator-2. (quickest way to submit answer but not recommended).
 
@@ -54,7 +54,7 @@ ALONG WITH
 
 and 1 out of the following (optional):
 
-9) my MC hardcore world (10 correct answers required)
+9) my MC world (10 correct answers required)
 
 10) bux (0.01/4 correct answers)
 
